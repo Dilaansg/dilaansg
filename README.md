@@ -1,33 +1,28 @@
-# Hello, I am Dilan Osorio ⚡︎
+### Give me a hard problem.
 
-<p align="left">
-  <b>Passionate about AI, Software Development, and Project Management.</b><br>
-  🎓 B.S. Systems and Computing Engineering Student @ <b>Universidad de los Andes</b>
-</p>
+I'm **Dilan Osorio**, a Systems & Computing Engineering student at **Universidad de los Andes** in Bogotá.
+I build software and hardware for problems with awkward constraints: no screen, no internet, no AVX, no budget. Then I measure until it holds up.
 
----
-
-### 🌌 Featured Projects
-
-* 🕶️ **ACPI (Crossing Assistant for the Visually Impaired)** | 🥇 *Gold Medal - Infomatrix South America*
-    * A hardware and software system developed to assist visually impaired individuals in crossing streets safely and autonomously.
-    * *Keywords: C++, Hardware Design, Social Impact*
-
-* 🤟 **GESTO**
-    * An interactive learning platform for Colombian Sign Language (LSC) powered by computer vision.
-    * *Keywords: Python, Computer Vision, Image Processing*
-
-* 💬 **Prompt Enhancer (IAndes)** * A copilot neural network which helps users optimize LLM prompts, focusing on sustainability (Green Computing), privacy, and a zero-friction user experience.
-    * *Keywords: Java, AI Optimization, Green Computing, Chrome Web Extension, Natural Language Processing*
+**Portfolio → [dilaansg.github.io](https://dilaansg.github.io)**
 
 ---
 
-### 💎 Tech Stack
+#### Case files
 
-**Programming Languages** ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white)
+| | Problem | What made it hard | |
+|---|---|---|---|
+| **[ACPI](https://github.com/Dilaansg/ACPI)** | Blind pedestrians crossing at traffic lights | No screen, phone in a pocket, and "go" is only safe if you're facing the right way. ESP32 + ESP-NOW + BLE + a compass-aware Android service. | Gold medal, Infomatrix South America 2025 |
+| **Papelería Express** | Document scanning and exact 1:1 printing for a shop | Must run on Windows 7 PCs without AVX2. C++17 / Qt rewrite, vision without OpenCV, CI that rejects any AVX instruction. | 22 MB build · 305 ms per A4 page |
+| **[GESTO](https://github.com/Dilaansg/Gesto)** | Practicing Colombian Sign Language alone | Real-time, fully offline, one .exe. MediaPipe landmarks + a lightweight classifier. | |
+| **[Prompt Enhancer](https://github.com/Dilaansg/PromptEnhancer-IANDES)** | Vague prompts that waste compute | Local-only Chrome extension: ONNX pipeline in the browser, nothing leaves your machine. | |
+| **[Schedule Maker](https://github.com/Dilaansg/Schedule-Maker-Uniandes)** | Building a conflict-free university timetable | Combinatorial explosion. Sections with identical timetables collapse into one node. | |
 
-**AI, Machine Learning & Vision** ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=flat&logo=opencv&logoColor=white)
+#### Field work
 
-**Frameworks & Architecture** ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
+I also work the way a forward-deployed engineer does: I embed with businesses, learn how the work really gets done, and ship the internal tools they run on. That code is private, but I'm happy to talk about the approach.
 
----
+#### Toolbox
+
+`Python` `C++17` `Java` `Kotlin` `TypeScript` · `PyTorch` `OpenCV` `MediaPipe` `ONNX Runtime` `ncnn` · `ESP32` `BLE` · `Qt` `Android` `Chrome MV3` `FastAPI` `Firebase` · `CMake` `GitHub Actions`
+
+<sub>Always up for talking with people building real things, so reach out through the portfolio.</sub>
